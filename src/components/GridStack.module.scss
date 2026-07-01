@@ -1,0 +1,12 @@
+/*
+ * GridStack コンポーネント用スタイル（CSS Modules）
+ *
+ * gridstack 標準 CSS は GridStack.tsx 内で import 済み。
+ * ここではラッパー要素の最小限の見た目だけを補う。
+ */
+
+.root {
+  /* グリッド領域の最小高さを確保し、空状態でも操作対象が分かるようにする */
+  min-height: 120px;
+  width: 100%;
+}
